@@ -1,1 +1,12 @@
 #ci-dialog{box-sizing:border-box;width:min(92vw,520px);max-height:85dvh;overflow:auto;padding:18px;border:1px solid var(--SmartThemeBorderColor,#777);border-radius:20px;background:var(--SmartThemeBlurTintColor,#222);color:var(--SmartThemeBodyColor,#eee);backdrop-filter:blur(18px);font:inherit}#ci-dialog::backdrop{background:#0007}#ci-dialog .ci-head,#ci-dialog .ci-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}#ci-dialog textarea{width:100%;box-sizing:border-box;min-height:150px;font-size:16px;resize:vertical}#ci-dialog .ci-status{font-size:.85em;margin:10px 0}#ci-dialog .ci-preview{max-height:24dvh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}#ci-dialog .ci-preview>div{padding:8px 0;border-bottom:1px solid var(--SmartThemeBorderColor,#777)}#ci-dialog .ci-actions{margin-top:12px}#ci-dialog .ci-go{flex:1}#ci-dialog button:disabled{opacity:.45;pointer-events:none}
+
+/* Neutral glass controls, scoped to this extension. */
+#ci-dialog{border-radius:28px;padding:20px;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+#ci-dialog textarea{border-radius:20px!important;padding:12px!important;border:1px solid rgba(128,128,128,.25)!important;background:rgba(128,128,128,.08)!important;box-shadow:none!important;color:inherit!important}
+#ci-dialog textarea::placeholder{color:currentColor;opacity:.48}
+#ci-dialog button.menu_button{box-sizing:border-box!important;display:flex!important;align-items:center;justify-content:center;flex-shrink:0;white-space:nowrap!important;word-break:keep-all!important;min-height:42px;height:42px;margin:0!important;padding:0 15px!important;border-radius:999px!important;background:rgba(128,128,128,.15)!important;background-image:none!important;border:1px solid rgba(128,128,128,.35)!important;color:inherit!important;box-shadow:none!important;text-shadow:none!important;filter:none!important;font:inherit!important}
+#ci-dialog button.ci-close{width:36px!important;min-width:36px!important;height:36px!important;min-height:36px!important;padding:0!important;font-size:22px!important}
+#ci-dialog button.ci-clear{width:auto!important;min-width:68px!important}
+#ci-dialog button.ci-go{flex:1 1 auto!important;width:auto!important;min-width:0!important}
+#ci-dialog button.menu_button:active:not(:disabled){background:rgba(128,128,128,.25)!important}
+#ci-dialog button.menu_button:disabled{opacity:.4!important;pointer-events:none}
